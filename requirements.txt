@@ -1,0 +1,6 @@
+pyTelegramBotAPI>=4.16.0
+haystack-ai>=2.27.0
+pinecone-haystack
+openai>=1.0.0
+python-dotenv>=1.0.1
+pydantic>=2.0.0

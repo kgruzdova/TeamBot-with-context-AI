@@ -1,0 +1,1817 @@
+2026-04-05 20:58:25,924 | INFO | teambot | Logging initialized: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 20:58:29,331 | INFO | teambot | Bot process starting...
+2026-04-05 20:58:30,642 | INFO | teambot | Bot username: @LLM_longterm_bot
+2026-04-05 20:58:30,642 | INFO | teambot | Starting long polling...
+2026-04-05 21:09:57,322 | ERROR | TeleBot | Infinity polling: polling exited
+2026-04-05 21:09:57,323 | ERROR | TeleBot | Break infinity polling
+2026-04-05 21:10:02,929 | INFO | teambot | Logging ready: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 21:10:06,219 | CRITICAL | teambot | Unhandled exception
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 519, in <module>
+    app = TeamTelegramBot(cfg)
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 115, in __init__
+    self._register_handlers()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 142, in _register_handlers
+    @bot.middleware_handler(update_types=["message"])
+     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 8591, in decorator
+    self.add_middleware_handler(handler, update_types)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 8608, in add_middleware_handler
+    raise RuntimeError("Middleware is not enabled. Use apihelper.ENABLE_MIDDLEWARE before initialising TeleBot.")
+RuntimeError: Middleware is not enabled. Use apihelper.ENABLE_MIDDLEWARE before initialising TeleBot.
+2026-04-05 21:10:50,415 | INFO | teambot | Logging ready: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 21:10:53,563 | INFO | teambot | Bot starting...
+2026-04-05 21:11:05,959 | INFO | teambot | Bot identity: @LLM_longterm_bot (id=7860229407)
+2026-04-05 21:11:05,959 | INFO | teambot | Starting infinity_polling...
+2026-04-05 21:11:10,481 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:10,489 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:14,610 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:14,615 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:18,732 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:18,737 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:22,855 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:22,860 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:27,090 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:27,094 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:31,257 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:31,262 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:35,536 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:35,540 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:39,637 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:39,641 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:43,725 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:43,729 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:47,825 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:47,830 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:51,920 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:51,926 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:11:56,022 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:11:56,026 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:00,104 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:00,109 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:04,192 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:04,197 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:08,298 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:08,303 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:12,396 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:12,401 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:16,490 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:16,495 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:20,586 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:20,590 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:24,694 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:24,699 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:28,806 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:28,811 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:32,896 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:32,903 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:37,006 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:37,011 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:41,115 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:41,120 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:12:45,228 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:12:45,233 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    msg = update.message
+          ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:00,629 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:00,634 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:04,770 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:04,775 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:08,937 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:08,942 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:24,325 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:24,329 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:28,431 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:28,436 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:32,549 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:32,554 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:36,693 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:36,698 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:40,789 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:40,794 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:44,890 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:44,895 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:49,000 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:49,006 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:53,096 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:53,101 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:13:57,212 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:13:57,217 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:14:01,307 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:14:01,312 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:14:05,530 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:14:05,535 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:14:09,634 | ERROR | TeleBot | ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"')
+2026-04-05 21:14:09,640 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 691, in __retrieve_updates
+    self.process_new_updates(updates)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 733, in process_new_updates
+    self.process_middlewares(update)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1011, in process_middlewares
+    typed_middleware_handler(self, getattr(update, update_type))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 147, in log_update
+    @bot.middleware_handler(update_types=["message"])
+              ^^^^^^^^^^^^^^
+AttributeError: ("'Message' object has no attribute 'message'", 'Typed middleware handler "TeamTelegramBot._register_handlers.<locals>.log_update"'). Did you mean: 'message_id'?
+
+2026-04-05 21:14:23,933 | INFO | teambot | Logging ready: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 21:14:27,349 | INFO | teambot | Bot starting...
+2026-04-05 21:14:28,456 | INFO | teambot | Bot identity: @LLM_longterm_bot (id=7860229407)
+2026-04-05 21:14:28,456 | INFO | teambot | Starting infinity_polling...
+2026-04-05 21:14:29,904 | INFO | teambot | UPDATE | chat_id=-1003730500629 type=supergroup | user_id=1004724739 username='Xeniia_gruzdova' | msg_id=49 | text='/start' | content_type=text
+2026-04-05 21:14:29,904 | INFO | teambot | Command /listen_start | chat_id=-1003730500629
+2026-04-05 21:14:30,999 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 154, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 10456, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 167, in cmd_listen_start
+    self._cmd_listen_start(message)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\telegram_bot.py", line 284, in _cmd_listen_start
+    self.bot.reply_to(
+    ~~~~~~~~~~~~~~~~~^
+        message,
+        ^^^^^^^^
+        f"Начал слушать '{chat_name}'.\nSession: {sess.session_id}\nОстановить: /listen_stop",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 6471, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1834, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        suggested_post_parameters=suggested_post_parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\apihelper.py", line 282, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\apihelper.py", line 197, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message to be replied not found
+
+2026-04-05 21:18:50,604 | INFO | teambot | Logging initialized: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 21:18:53,386 | INFO | teambot | Bot process starting...
+2026-04-05 21:18:54,682 | INFO | teambot | Bot username: @LLM_longterm_bot
+2026-04-05 21:18:54,683 | INFO | teambot | Starting long polling...
+2026-04-05 21:34:52,506 | ERROR | TeleBot | Infinity polling: polling exited
+2026-04-05 21:34:52,507 | ERROR | TeleBot | Break infinity polling
+2026-04-05 21:34:57,919 | INFO | teambot | Logging initialized: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 21:35:00,870 | INFO | teambot | Bot process starting...
+2026-04-05 21:35:02,192 | INFO | teambot | Bot username: @LLM_longterm_bot id=7860229407
+2026-04-05 21:35:02,537 | INFO | teambot | Telegram webhook: url='' pending=0
+2026-04-05 21:35:02,538 | INFO | teambot | Starting long polling (long_polling_timeout=50s, HTTP read>=90s)...
+2026-04-05 21:35:51,981 | INFO | teambot | Command /ask chat_id=-1003730500629 question='Что думаешь?' recent_lines=0
+2026-04-05 21:35:51,982 | INFO | haystack_pipeline | opinion_multistep: chat_id=-1003730500629 question='Что думаешь?' recent_chars=51 top_k=12
+2026-04-05 21:35:54,623 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 21:35:55,821 | INFO | haystack_integrations.document_stores.pinecone.document_store | Connecting to existing index longtermmemory. `dimension`, `spec`, and `metric` will be ignored.
+2026-04-05 21:35:57,715 | INFO | haystack_pipeline | opinion_multistep: retrieved_docs=0
+2026-04-05 21:36:01,146 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 21:36:01,153 | INFO | haystack_pipeline | opinion_multistep: internal_summary_chars=475
+2026-04-05 21:36:03,125 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 21:36:03,126 | INFO | haystack_pipeline | opinion_multistep: final_chars=301
+2026-04-05 22:30:29,618 | ERROR | TeleBot | Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=90)
+2026-04-05 22:30:29,624 | ERROR | TeleBot | Exception traceback:
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Python314\Lib\http\client.py", line 1450, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python314\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\requests\adapters.py", line 645, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=90)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\apihelper.py", line 339, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\requests\sessions.py", line 592, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\requests\sessions.py", line 706, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\VSCode\Project\TEAMBot\venv\Lib\site-packages\requests\adapters.py", line 691, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=90)
+
+2026-04-05 22:30:45,990 | ERROR | TeleBot | Infinity polling: polling exited
+2026-04-05 22:30:45,991 | ERROR | TeleBot | Break infinity polling
+2026-04-05 22:31:09,907 | INFO | teambot | Logging initialized: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 22:31:12,884 | INFO | teambot | Bot process starting...
+2026-04-05 22:31:13,517 | INFO | teambot | Bot username: @LLM_longterm_bot id=7860229407
+2026-04-05 22:31:13,666 | INFO | teambot | Telegram webhook: url='' pending=0
+2026-04-05 22:31:13,667 | INFO | teambot | Starting long polling (long_polling_timeout=50s, HTTP read>=90s)...
+2026-04-05 22:36:36,887 | INFO | teambot | Command /ask chat_id=-1003730500629 question='что ты умеешь?' recent_lines=0
+2026-04-05 22:36:36,888 | INFO | haystack_pipeline | opinion_multistep: chat_id=-1003730500629 question='что ты умеешь?' recent_chars=51 top_k=12
+2026-04-05 22:36:49,234 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 22:36:51,053 | INFO | haystack_integrations.document_stores.pinecone.document_store | Connecting to existing index longtermmemory. `dimension`, `spec`, and `metric` will be ignored.
+2026-04-05 22:36:54,254 | INFO | haystack_pipeline | opinion_multistep: retrieved_docs=0
+2026-04-05 22:37:00,104 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:37:00,112 | INFO | haystack_pipeline | opinion_multistep: internal_summary_chars=1268
+2026-04-05 22:37:03,675 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:37:03,675 | INFO | haystack_pipeline | opinion_multistep: final_chars=719
+2026-04-05 22:37:04,495 | INFO | teambot | Telegram send OK chat_id=-1003730500629 thread_id=None part=1/1 sent_message_id=64
+2026-04-05 22:38:16,492 | INFO | teambot | Command /ask chat_id=-1003730500629 question='что на счет великов?' recent_lines=0
+2026-04-05 22:38:16,492 | INFO | haystack_pipeline | opinion_multistep: chat_id=-1003730500629 question='что на счет великов?' recent_chars=51 top_k=12
+2026-04-05 22:38:28,308 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 22:38:30,073 | INFO | haystack_pipeline | opinion_multistep: retrieved_docs=0
+2026-04-05 22:38:33,717 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:38:33,718 | INFO | haystack_pipeline | opinion_multistep: internal_summary_chars=671
+2026-04-05 22:38:35,533 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:38:35,534 | INFO | haystack_pipeline | opinion_multistep: final_chars=274
+2026-04-05 22:38:36,136 | INFO | teambot | Telegram send OK chat_id=-1003730500629 thread_id=None part=1/1 sent_message_id=66
+2026-04-05 22:40:20,772 | ERROR | TeleBot | Infinity polling: polling exited
+2026-04-05 22:40:20,772 | ERROR | TeleBot | Break infinity polling
+2026-04-05 22:40:35,120 | INFO | teambot | Logging initialized: level=INFO file=D:\VSCode\Project\TEAMBot\logs\teambot.log
+2026-04-05 22:40:38,080 | INFO | teambot | Bot process starting...
+2026-04-05 22:40:38,682 | INFO | teambot | Bot username: @LLM_longterm_bot id=7860229407
+2026-04-05 22:40:38,683 | INFO | teambot | Контекст чата как в группе с примером: в @BotFather отключите «Group Privacy», иначе бот не видит чужие сообщения и буфер недавних реплик будет неполным.
+2026-04-05 22:40:38,826 | INFO | teambot | Telegram webhook: url='' pending=0
+2026-04-05 22:40:38,827 | INFO | teambot | Starting long polling (long_polling_timeout=50s, HTTP read>=90s)...
+2026-04-05 22:49:00,666 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=77 from_id=1004724739 addresses_bot=True preview='@LLM_longterm_bot Что думаешь?' entities=['mention']
+2026-04-05 22:49:00,667 | INFO | teambot | Address to bot chat_id=-1003730500629 flags={'plain_mention': True, 'entity_mention': True, 'reply_to_bot': False} question='Что думаешь?' buffer_lines=1
+2026-04-05 22:49:12,543 | INFO | teambot | Telegram placeholder OK chat_id=-1003730500629 thread_id=None sent_message_id=78
+2026-04-05 22:49:12,709 | INFO | haystack_pipeline | opinion_multistep: chat_id=-1003730500629 question='Что думаешь?' recent_chars=89 top_k=12
+2026-04-05 22:49:14,089 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 22:49:15,754 | INFO | haystack_integrations.document_stores.pinecone.document_store | Connecting to existing index longtermmemory. `dimension`, `spec`, and `metric` will be ignored.
+2026-04-05 22:49:18,881 | INFO | haystack_pipeline | opinion_multistep: retrieved_docs=0
+2026-04-05 22:49:24,358 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:24,367 | INFO | haystack_pipeline | opinion_multistep: internal_summary_chars=817
+2026-04-05 22:49:26,353 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:26,354 | INFO | haystack_pipeline | opinion_multistep: final_chars=244
+2026-04-05 22:49:26,741 | INFO | teambot | Telegram edit OK (финальный ответ) chat_id=-1003730500629 message_id=78
+2026-04-05 22:49:49,753 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=79 from_id=1004724739 addresses_bot=False preview='Привет. Нужно решить что сегодня будем делать? Может в кино?' entities=[]
+2026-04-05 22:50:04,059 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=80 from_id=7209689971 addresses_bot=False preview='Не хочу. Не интересные фильмы сейчас' entities=[]
+2026-04-05 22:50:17,098 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=81 from_id=7209689971 addresses_bot=False preview='Может на великах?' entities=[]
+2026-04-05 22:50:25,642 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=82 from_id=1004724739 addresses_bot=False preview='кажется дождь начинается' entities=[]
+2026-04-05 22:50:40,213 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=83 from_id=7209689971 addresses_bot=False preview='Тогда фильм дома посмотрим?' entities=[]
+2026-04-05 22:50:57,957 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=84 from_id=1004724739 addresses_bot=True preview='@LLM_longterm_bot Что думаешь/' entities=['mention']
+2026-04-05 22:50:57,958 | INFO | teambot | Address to bot chat_id=-1003730500629 flags={'plain_mention': True, 'entity_mention': True, 'reply_to_bot': False} question='Что думаешь/' buffer_lines=7
+2026-04-05 22:50:58,131 | INFO | teambot | Telegram placeholder OK chat_id=-1003730500629 thread_id=None sent_message_id=85
+2026-04-05 22:50:58,285 | INFO | haystack_pipeline | opinion_multistep: chat_id=-1003730500629 question='Что думаешь/' recent_chars=565 top_k=12
+2026-04-05 22:51:10,046 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 22:51:11,991 | INFO | haystack_pipeline | opinion_multistep: retrieved_docs=0
+2026-04-05 22:51:15,815 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:51:15,816 | INFO | haystack_pipeline | opinion_multistep: internal_summary_chars=766
+2026-04-05 22:51:19,406 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:51:19,407 | INFO | haystack_pipeline | opinion_multistep: final_chars=563
+2026-04-05 22:51:19,620 | INFO | teambot | Telegram edit OK (финальный ответ) chat_id=-1003730500629 message_id=85
+2026-04-05 22:53:19,461 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=86 from_id=7209689971 addresses_bot=False preview='Сегодня хочется посмотреть что-то лёгкое, может комедию выберим?' entities=[]
+2026-04-05 22:53:32,041 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=87 from_id=1004724739 addresses_bot=False preview='Я ужасы хотела' entities=[]
+2026-04-05 22:57:44,385 | INFO | teambot | Command /listen_start in chat_id=-1003730500629
+2026-04-05 22:57:45,089 | INFO | teambot | Telegram send OK chat_id=-1003730500629 thread_id=None part=1/1 sent_message_id=90
+2026-04-05 23:00:49,193 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=91 from_id=7209689971 addresses_bot=False preview='Не хочется быть в напряжении, хочется посмеяться' entities=[]
+2026-04-05 23:00:49,300 | INFO | haystack.core.pipeline.pipeline | Running component doc_embedder
+2026-04-05 23:01:01,143 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 23:01:01,339 | INFO | haystack.core.pipeline.pipeline | Running component writer
+2026-04-05 23:01:14,568 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=92 from_id=1004724739 addresses_bot=False preview='Мне хочется нервишки пощекатать' entities=[]
+2026-04-05 23:01:14,569 | INFO | haystack.core.pipeline.pipeline | Running component doc_embedder
+2026-04-05 23:01:15,273 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 23:01:15,279 | INFO | haystack.core.pipeline.pipeline | Running component writer
+2026-04-05 23:01:51,657 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=93 from_id=7209689971 addresses_bot=False preview='Блин смотри свой фильм, я буду смотреть свой' entities=[]
+2026-04-05 23:01:51,698 | INFO | haystack.core.pipeline.pipeline | Running component doc_embedder
+2026-04-05 23:01:52,333 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 23:01:52,339 | INFO | haystack.core.pipeline.pipeline | Running component writer
+2026-04-05 23:02:28,228 | INFO | teambot | TEXT_IN chat_id=-1003730500629 msg_id=94 from_id=1004724739 addresses_bot=False preview='Уговорила' entities=[]
+2026-04-05 23:02:28,229 | INFO | haystack.core.pipeline.pipeline | Running component doc_embedder
+2026-04-05 23:02:40,044 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 23:02:40,102 | INFO | haystack.core.pipeline.pipeline | Running component writer
+2026-04-05 23:02:44,863 | INFO | teambot | Command /listen_stop in chat_id=-1003730500629
+2026-04-05 23:02:44,887 | INFO | haystack.core.pipeline.base | Warming up component llm...
+2026-04-05 23:02:44,887 | INFO | haystack.core.pipeline.pipeline | Running component prompt_builder
+2026-04-05 23:02:44,890 | INFO | haystack.core.pipeline.pipeline | Running component llm
+2026-04-05 23:02:48,420 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 23:02:48,422 | INFO | haystack.core.pipeline.pipeline | Running component doc_embedder
+2026-04-05 23:02:49,040 | INFO | httpx | HTTP Request: POST https://api.proxyapi.ru/openai/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-05 23:02:49,046 | INFO | haystack.core.pipeline.pipeline | Running component writer
+2026-04-05 23:03:01,475 | INFO | teambot | Telegram send OK chat_id=-1003730500629 thread_id=None part=1/1 sent_message_id=96
